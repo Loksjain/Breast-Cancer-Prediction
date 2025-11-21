@@ -1,0 +1,46 @@
+# Virtual environments
+.venv/
+frontend/.venv/
+
+# Python cache and artifacts
+__pycache__/
+*.py[cod]
+*.pkl
+*.joblib
+*.h5
+*.db
+*.sqlite
+*.log
+
+# Notebooks and data dumps
+*.ipynb
+*/.ipynb_checkpoints/
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.arrow
+*.npy
+*.npz
+
+# Node / frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.cache/
+frontend/.turbo/
+frontend/.parcel-cache/
+
+# Build outputs
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Environment variables and editor settings
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
